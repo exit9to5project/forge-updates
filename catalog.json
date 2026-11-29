@@ -7,13 +7,13 @@
      "name": "jot-suite",
      "title": "Jot Suite",
      "about": "Your setup assistant: walks you through accounts, API keys, the Jot Suite connector, plugin installs and your brand, then runs VXE Control Center's research buttons.",
-     "version": "2.8.2"
+     "version": "2.8.3"
     },
     {
      "name": "brand-builder",
      "title": "Brand Builder",
      "about": "Builds your brand's foundation, customer psychology and voice through structured interview questions - everything else writes from it.",
-     "version": "3.7.4"
+     "version": "3.7.5"
     },
     {
      "name": "founder-story",
@@ -42,13 +42,13 @@
      "name": "short-form-video",
      "title": "Short-Form Video",
      "about": "Reels, TikTok and Shorts scripts in your voice, ready for VoxVid Director.",
-     "version": "6.13.4"
+     "version": "6.13.5"
     },
     {
      "name": "carousel",
      "title": "Carousel",
      "about": "Instagram carousels: covers, slides and caption in your voice.",
-     "version": "1.5.5"
+     "version": "1.5.6"
     },
     {
      "name": "email",
@@ -83,13 +83,13 @@
      "name": "calendar",
      "title": "Calendar",
      "about": "Plans your month of content and schedules it.",
-     "version": "3.7.3"
+     "version": "3.7.4"
     },
     {
      "name": "analyst",
      "title": "Analyst",
      "about": "Reads your results every week and tells you what's working and what to change.",
-     "version": "1.0.7"
+     "version": "1.0.8"
     },
     {
      "name": "creator-scout",
@@ -101,13 +101,13 @@
      "name": "viral-research",
      "title": "Viral Research",
      "about": "Runs the weekly viral research in VXE and turns the best posts into templates.",
-     "version": "0.8.0"
+     "version": "0.8.3"
     },
     {
      "name": "template-extractor",
      "title": "Template Extractor",
      "about": "Turns any high-performing post, email or video into a reusable madlib template.",
-     "version": "2.2.7"
+     "version": "2.2.8"
     }
    ]
   }
