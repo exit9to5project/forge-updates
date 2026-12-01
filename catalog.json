@@ -7,13 +7,13 @@
      "name": "jot-suite",
      "title": "Jot Suite",
      "about": "Your setup assistant: walks you through accounts, API keys, the Jot Suite connector, plugin installs and your brand, then runs VXE Control Center's research buttons.",
-     "version": "2.8.6"
+     "version": "2.9.0"
     },
     {
      "name": "brand-builder",
      "title": "Brand Builder",
      "about": "Builds your brand's foundation, customer psychology and voice through structured interview questions - everything else writes from it.",
-     "version": "3.8.0"
+     "version": "3.8.1"
     },
     {
      "name": "founder-story",
