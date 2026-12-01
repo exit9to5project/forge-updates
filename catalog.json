@@ -13,7 +13,7 @@
      "name": "brand-builder",
      "title": "Brand Builder",
      "about": "Builds your brand's foundation, customer psychology and voice through structured interview questions - everything else writes from it.",
-     "version": "3.7.9"
+     "version": "3.8.0"
     },
     {
      "name": "founder-story",
@@ -66,7 +66,7 @@
      "name": "blog",
      "title": "Blog",
      "about": "Long-form blog posts that rank and lead readers to your community.",
-     "version": "3.0.1"
+     "version": "3.0.2"
     },
     {
      "name": "website-studio",
