@@ -7,7 +7,7 @@
      "name": "jot-suite",
      "title": "Jot Suite",
      "about": "Your setup assistant: walks you through accounts, API keys, the Jot Suite connector, plugin installs and your brand, then runs VXE Control Center's research buttons.",
-     "version": "2.8.4"
+     "version": "2.8.5"
     },
     {
      "name": "brand-builder",
@@ -42,7 +42,7 @@
      "name": "short-form-video",
      "title": "Short-Form Video",
      "about": "Reels, TikTok and Shorts scripts in your voice, ready for VoxVid Director.",
-     "version": "6.14.1"
+     "version": "6.15.0"
     },
     {
      "name": "carousel",
@@ -83,7 +83,7 @@
      "name": "calendar",
      "title": "Calendar",
      "about": "Plans your month of content and schedules it.",
-     "version": "3.7.4"
+     "version": "3.7.5"
     },
     {
      "name": "analyst",
