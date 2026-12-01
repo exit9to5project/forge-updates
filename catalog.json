@@ -13,7 +13,7 @@
      "name": "brand-builder",
      "title": "Brand Builder",
      "about": "Builds your brand's foundation, customer psychology and voice through structured interview questions - everything else writes from it.",
-     "version": "3.7.5"
+     "version": "3.7.6"
     },
     {
      "name": "founder-story",
@@ -48,25 +48,25 @@
      "name": "carousel",
      "title": "Carousel",
      "about": "Instagram carousels: covers, slides and caption in your voice.",
-     "version": "1.5.6"
+     "version": "1.6.0"
     },
     {
      "name": "email",
      "title": "Email",
      "about": "Single emails and full sequences in your voice.",
-     "version": "3.5.4"
+     "version": "3.6.0"
     },
     {
      "name": "skool-post",
      "title": "Skool Post",
      "about": "Community posts for your Skool group.",
-     "version": "3.6.4"
+     "version": "3.7.0"
     },
     {
      "name": "blog",
      "title": "Blog",
      "about": "Long-form blog posts that rank and lead readers to your community.",
-     "version": "2.6.2"
+     "version": "2.8.0"
     },
     {
      "name": "website-studio",
@@ -83,7 +83,7 @@
      "name": "calendar",
      "title": "Calendar",
      "about": "Plans your month of content and schedules it.",
-     "version": "3.8.2"
+     "version": "3.9.0"
     },
     {
      "name": "analyst",
