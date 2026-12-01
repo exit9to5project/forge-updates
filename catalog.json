@@ -7,13 +7,13 @@
      "name": "jot-suite",
      "title": "Jot Suite",
      "about": "Your setup assistant: walks you through accounts, API keys, the Jot Suite connector, plugin installs and your brand, then runs VXE Control Center's research buttons.",
-     "version": "2.9.1"
+     "version": "2.9.2"
     },
     {
      "name": "brand-builder",
      "title": "Brand Builder",
      "about": "Builds your brand's foundation, customer psychology and voice through structured interview questions - everything else writes from it.",
-     "version": "3.8.1"
+     "version": "3.8.2"
     },
     {
      "name": "founder-story",
@@ -48,7 +48,7 @@
      "name": "carousel",
      "title": "Carousel",
      "about": "Instagram carousels: covers, slides and caption in your voice.",
-     "version": "1.6.0"
+     "version": "1.6.1"
     },
     {
      "name": "email",
@@ -60,13 +60,13 @@
      "name": "skool-post",
      "title": "Skool Post",
      "about": "Community posts for your Skool group.",
-     "version": "3.7.0"
+     "version": "3.7.1"
     },
     {
      "name": "blog",
      "title": "Blog",
      "about": "Long-form blog posts that rank and lead readers to your community.",
-     "version": "3.1.0"
+     "version": "3.1.1"
     },
     {
      "name": "website-studio",
@@ -83,7 +83,7 @@
      "name": "calendar",
      "title": "Calendar",
      "about": "Plans your month of content and schedules it.",
-     "version": "3.9.0"
+     "version": "3.9.1"
     },
     {
      "name": "analyst",
