@@ -7,7 +7,7 @@
      "name": "jot-suite",
      "title": "Jot Suite",
      "about": "Your setup assistant: walks you through accounts, API keys, the Jot Suite connector, plugin installs and your brand, then runs VXE Control Center's research buttons.",
-     "version": "2.9.3"
+     "version": "2.9.4"
     },
     {
      "name": "brand-builder",
@@ -48,7 +48,7 @@
      "name": "carousel",
      "title": "Carousel",
      "about": "Instagram carousels: covers, slides and caption in your voice.",
-     "version": "1.6.3"
+     "version": "1.7.0"
     },
     {
      "name": "email",
@@ -83,7 +83,7 @@
      "name": "calendar",
      "title": "Calendar",
      "about": "Plans your month of content and schedules it.",
-     "version": "3.9.2"
+     "version": "3.9.3"
     },
     {
      "name": "analyst",
@@ -101,13 +101,13 @@
      "name": "viral-research",
      "title": "Viral Research",
      "about": "Runs the weekly viral research in VXE and turns the best posts into templates.",
-     "version": "0.8.7"
+     "version": "0.9.0"
     },
     {
      "name": "template-extractor",
      "title": "Template Extractor",
      "about": "Turns any high-performing post, email or video into a reusable madlib template.",
-     "version": "2.2.9"
+     "version": "2.3.0"
     }
    ]
   }
