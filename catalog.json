@@ -48,7 +48,7 @@
      "name": "carousel",
      "title": "Carousel",
      "about": "Instagram carousels: covers, slides and caption in your voice.",
-     "version": "1.7.0"
+     "version": "1.7.1"
     },
     {
      "name": "email",
@@ -60,13 +60,13 @@
      "name": "skool-post",
      "title": "Skool Post",
      "about": "Community posts for your Skool group.",
-     "version": "3.7.4"
+     "version": "3.7.5"
     },
     {
      "name": "blog",
      "title": "Blog",
      "about": "Long-form blog posts that rank and lead readers to your community.",
-     "version": "3.2.0"
+     "version": "3.2.1"
     },
     {
      "name": "website-studio",
