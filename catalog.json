@@ -31,7 +31,7 @@
      "name": "idea-engine",
      "title": "Idea Engine",
      "about": "Finds and banks content ideas from your brand psychology and the books you love.",
-     "version": "1.15.0"
+     "version": "2.0.0"
     }
    ]
   },
@@ -42,7 +42,7 @@
      "name": "short-form-video",
      "title": "Short-Form Video",
      "about": "Reels, TikTok and Shorts scripts in your voice, ready for VoxVid Director.",
-     "version": "6.17.0"
+     "version": "7.0.0"
     },
     {
      "name": "carousel",
