@@ -10,12 +10,12 @@
  "founder-story": "3.4.5",
  "get-started": "1.12.0",
  "idea-engine": "2.0.1",
- "jot-suite": "2.9.8",
+ "jot-suite": "2.9.9",
  "offer-extractor": "2.3.1",
  "scroll-craft": "1.1.1",
  "short-form-video": "8.4.0",
  "skool-post": "3.7.5",
- "template-extractor": "2.4.0",
- "viral-research": "0.9.1",
+ "template-extractor": "3.0.0",
+ "viral-research": "1.0.0",
  "website-studio": "1.0.2"
 }
