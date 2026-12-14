@@ -42,7 +42,7 @@
      "name": "short-form-video",
      "title": "Short-Form Video",
      "about": "Reels, TikTok and Shorts scripts in your voice, ready for VoxVid Director.",
-     "version": "9.2.5"
+     "version": "9.2.6"
     },
     {
      "name": "carousel",
@@ -113,7 +113,7 @@
      "name": "template-extractor",
      "title": "Template Extractor",
      "about": "Turns any high-performing post, email or video into a reusable madlib template.",
-     "version": "3.0.3"
+     "version": "3.0.4"
     }
    ]
   }
