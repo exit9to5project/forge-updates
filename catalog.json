@@ -48,31 +48,31 @@
      "name": "carousel",
      "title": "Carousel",
      "about": "Instagram carousels: covers, slides and caption in your voice.",
-     "version": "1.7.1"
+     "version": "1.7.2"
     },
     {
      "name": "email",
      "title": "Email",
      "about": "Single emails and full sequences in your voice.",
-     "version": "3.6.1"
+     "version": "3.6.2"
     },
     {
      "name": "skool-post",
      "title": "Skool Post",
      "about": "Community posts for your Skool group.",
-     "version": "3.7.5"
+     "version": "3.7.6"
     },
     {
      "name": "facebook-post",
      "title": "Facebook Post",
      "about": "Posts for your Facebook Page that bring people into your community, made from that week's video or a fresh idea.",
-     "version": "1.0.2"
+     "version": "1.0.3"
     },
     {
      "name": "blog",
      "title": "Blog",
      "about": "Long-form blog posts that rank and lead readers to your community.",
-     "version": "3.2.1"
+     "version": "3.2.2"
     },
     {
      "name": "website-studio",
