@@ -13,7 +13,7 @@
      "name": "brand-builder",
      "title": "Brand Builder",
      "about": "Builds your brand's foundation, customer psychology and voice through structured interview questions - everything else writes from it.",
-     "version": "3.9.5"
+     "version": "4.0.0"
     },
     {
      "name": "founder-story",
@@ -31,7 +31,7 @@
      "name": "idea-engine",
      "title": "Idea Engine",
      "about": "Finds and banks content ideas from your brand psychology and the books you love.",
-     "version": "2.0.1"
+     "version": "2.1.0"
     }
    ]
   },
@@ -54,7 +54,7 @@
      "name": "email",
      "title": "Email",
      "about": "Single emails and full sequences in your voice.",
-     "version": "3.6.2"
+     "version": "3.6.3"
     },
     {
      "name": "skool-post",
@@ -72,7 +72,7 @@
      "name": "blog",
      "title": "Blog",
      "about": "Long-form blog posts that rank and lead readers to your community.",
-     "version": "3.2.2"
+     "version": "3.2.3"
     },
     {
      "name": "website-studio",
@@ -95,7 +95,7 @@
      "name": "analyst",
      "title": "Analyst",
      "about": "Reads your results every week and tells you what's working and what to change.",
-     "version": "1.0.8"
+     "version": "1.0.9"
     },
     {
      "name": "creator-scout",
