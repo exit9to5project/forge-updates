@@ -13,19 +13,19 @@
      "name": "brand-builder",
      "title": "Brand Builder",
      "about": "Builds your brand's foundation, customer psychology and voice through structured interview questions - everything else writes from it.",
-     "version": "4.1.0"
+     "version": "4.1.1"
     },
     {
      "name": "founder-story",
      "title": "Founder Story",
      "about": "A guided interview that turns your journey into your founder story.",
-     "version": "3.4.5"
+     "version": "3.4.6"
     },
     {
      "name": "offer-extractor",
      "title": "Offer Extractor",
      "about": "Captures your offer and gifts so every piece of content points to the right next step.",
-     "version": "2.5.3"
+     "version": "2.5.4"
     },
     {
      "name": "idea-engine",
