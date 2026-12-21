@@ -13,7 +13,7 @@
      "name": "brand-builder",
      "title": "Brand Builder",
      "about": "Builds your brand's foundation, customer psychology and voice through structured interview questions - everything else writes from it.",
-     "version": "4.3.7"
+     "version": "4.3.9"
     },
     {
      "name": "founder-story",
@@ -25,13 +25,13 @@
      "name": "offer-extractor",
      "title": "Offer Extractor",
      "about": "Captures your offer and gifts so every piece of content points to the right next step.",
-     "version": "2.6.1"
+     "version": "2.6.2"
     },
     {
      "name": "idea-engine",
      "title": "Idea Engine",
      "about": "Finds and banks content ideas from your brand psychology and the books you love.",
-     "version": "2.7.1"
+     "version": "2.7.3"
     }
    ]
   },
