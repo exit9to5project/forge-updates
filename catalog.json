@@ -7,25 +7,25 @@
      "name": "jot-suite",
      "title": "Jot Suite",
      "about": "Your setup assistant: walks you through accounts, API keys, the Jot Suite connector, plugin installs and your brand, then runs VXE Control Center's research buttons.",
-     "version": "3.2.1"
+     "version": "3.3.4"
     },
     {
      "name": "brand-builder",
      "title": "Brand Builder",
      "about": "Builds your brand's foundation, customer psychology and voice through structured interview questions - everything else writes from it.",
-     "version": "4.1.2"
+     "version": "4.3.4"
     },
     {
      "name": "founder-story",
      "title": "Founder Story",
      "about": "A guided interview that turns your journey into your founder story.",
-     "version": "3.4.6"
+     "version": "3.4.9"
     },
     {
      "name": "offer-extractor",
      "title": "Offer Extractor",
      "about": "Captures your offer and gifts so every piece of content points to the right next step.",
-     "version": "2.5.5"
+     "version": "2.6.1"
     },
     {
      "name": "idea-engine",
@@ -42,43 +42,43 @@
      "name": "short-form-video",
      "title": "Short-Form Video",
      "about": "Reels, TikTok and Shorts scripts in your voice, ready for VoxVid Director.",
-     "version": "9.5.1"
+     "version": "9.6.5"
     },
     {
      "name": "carousel",
      "title": "Carousel",
      "about": "Instagram carousels: covers, slides and caption in your voice.",
-     "version": "1.7.4"
+     "version": "1.7.8"
     },
     {
      "name": "email",
      "title": "Email",
      "about": "Single emails and full sequences in your voice.",
-     "version": "3.6.5"
+     "version": "3.7.0"
     },
     {
      "name": "skool-post",
      "title": "Skool Post",
      "about": "Community posts for your Skool group.",
-     "version": "3.7.8"
+     "version": "3.8.3"
     },
     {
      "name": "facebook-post",
      "title": "Facebook Post",
      "about": "Posts for your Facebook Page that bring people into your community, made from that week's video or a fresh idea.",
-     "version": "1.0.5"
+     "version": "1.0.8"
     },
     {
      "name": "blog",
      "title": "Blog",
      "about": "Long-form blog posts that rank and lead readers to your community.",
-     "version": "3.2.3"
+     "version": "3.2.7"
     },
     {
      "name": "website-studio",
      "title": "Website Studio",
      "about": "Builds a new website or gives an existing one a full facelift.",
-     "version": "1.0.2"
+     "version": "1.0.5"
     }
    ]
   },
